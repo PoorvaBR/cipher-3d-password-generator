@@ -6,6 +6,16 @@ An interactive 3D mechanical cryptex password generator built with React, TypeSc
 
 ---
 
+## Screenshots
+
+### Dark Mode
+![Cipher 3D Password Generator — Dark Mode](./docs/screenshots/dark-mode.jpg)
+
+### Light Mode
+![Cipher 3D Password Generator — Light Mode](./docs/screenshots/light-mode.jpg)
+
+---
+
 ## Highlights
 
 | Feature | Details |
