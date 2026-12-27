@@ -2,7 +2,7 @@
 
 An interactive 3D mechanical cryptex password generator built with React, TypeScript, Tailwind CSS, and Three.js. Generate cryptographically secure passwords directly in the browser, inspect every character on rotating 3D tumbler rings, and export a matching Python 3 script powered by `secrets`.
 
-**[Live Demo →](https://ais-pre-7i76olw7fy6yvfrikbigwt-1045906473911.asia-southeast1.run.app)**
+**Live Demos:** [Vercel →](https://cipher-3d-password-generator.vercel.app) · [Render →](https://cipher-3d-password-generator.onrender.com)
 
 ---
 
