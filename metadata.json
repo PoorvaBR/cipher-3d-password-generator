@@ -1,0 +1,6 @@
+{
+  "name": "Cipher",
+  "description": "Interactive 3D mechanical cryptex password generator with custom length and complexity, tactile animations, sound effects, haptics, dark mode, and companion Python 3 code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
